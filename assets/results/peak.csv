@@ -1,0 +1,16 @@
+variant,threads,gflops_best,gflops_median
+scalar_noFMA,1,8.17,8.12
+scalar_noFMA,2,16.19,16.10
+scalar_noFMA,4,30.62,30.42
+scalar_noFMA,8,39.00,38.96
+scalar_noFMA,12,46.32,45.56
+scalar_FMA,1,17.45,17.28
+scalar_FMA,2,34.44,34.22
+scalar_FMA,4,65.09,64.85
+scalar_FMA,8,99.57,99.27
+scalar_FMA,12,97.01,96.45
+AVX2_FMA,1,69.17,68.82
+AVX2_FMA,2,136.48,134.70
+AVX2_FMA,4,260.40,259.65
+AVX2_FMA,8,209.85,209.55
+AVX2_FMA,12,314.16,311.30
